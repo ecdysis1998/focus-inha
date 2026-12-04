@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "FOCUS INHA · Together We Grow",
+  "short_name": "FOCUS INHA",
+  "lang": "ko",
+  "description": "함께 공부하고 인하의 숲을 키워요.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0D1916",
+  "theme_color": "#0D1916",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },
+    {
+      "src": "./maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
