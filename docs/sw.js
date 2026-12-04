@@ -1,5 +1,5 @@
 const prefix = "focus-inha:" + self.registration.scope + ":",
-  version = prefix + "3";
+  version = prefix + "4";
 const files = [
   "./",
   "index.html",
